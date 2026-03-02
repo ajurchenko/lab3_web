@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Галерея зображень</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="gallery">
+
+        <div class="main-image">
+            <button id="prevBtn">&#10094;</button>
+            <img id="currentImage" src="images/photo1.jpeg" alt="Головне зображення">
+            <button id="nextBtn">&#10095;</button>
+        </div>
+
+        <div class="thumbnails">
+            <img class="thumb active" src="images/photo1.jpeg" data-full="images/photo1.jpeg" alt="">
+            <img class="thumb" src="images/photo2.webp" data-full="images/photo2.webp" alt="">
+            <img class="thumb" src="images/photo3.jfif" data-full="images/photo3.jfif" alt="">
+            <img class="thumb" src="images/photo4.jpg" data-full="images/photo4.jpg" alt="">
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
